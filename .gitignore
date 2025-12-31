@@ -9,6 +9,7 @@
 *.crt
 secrets.json
 credentials.json
+portfolio_config.json
 
 # ============================================================================
 # PYTHON
