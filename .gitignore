@@ -1,2 +1,207 @@
-/.env
-/portfolio_config.json
+# ============================================================================
+# ENVIRONMENT & SECRETS
+# ============================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+secrets.json
+credentials.json
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+*.pyo
+
+# ============================================================================
+# VIRTUAL ENVIRONMENT
+# ============================================================================
+venv/
+ENV/
+env/
+.venv
+env.bak/
+venv.bak/
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+*.code-workspace
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
+*.log
+logs/
+*.tmp
+*.temp
+/tmp/
+.cache/
+*.cache
+*.pid
+
+# ============================================================================
+# DATABASE & DATA
+# ============================================================================
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+*.csv
+data/
+*.xlsx
+*.xls
+
+# ============================================================================
+# TESTING
+# ============================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.nose*
+coverage.xml
+*.cover
+
+# ============================================================================
+# TELEGRAM & API RELATED
+# ============================================================================
+telegram_session/
+telegram_session.json
+*.session
+bot_token.txt
+chat_id.txt
+api_keys.txt
+
+# ============================================================================
+# SYSTEM FILES
+# ============================================================================
+.DS_Store
+Thumbs.db
+*.bak
+*.backup
+*~
+.~*
+.directory
+
+# ============================================================================
+# CONFIGURATION (KEEP EXAMPLES)
+# ============================================================================
+# .env.example - KEEP THIS (no leading dot means it's tracked)
+# portfolio_config.example.json - KEEP THIS
+
+# ============================================================================
+# SENSITIVE DATA PATTERNS
+# ============================================================================
+# Ignore any file containing secrets/tokens
+*secret*
+*token*
+*credential*
+*password*
+*key*
+*auth*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ============================================================================
+# MONITORING & AUTOMATION
+# ============================================================================
+automation_logs/
+monitoring_data/
+*.state
+state.json
+
+# ============================================================================
+# BACKUP FILES
+# ============================================================================
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*~
+
+# ============================================================================
+# DOCKER (if used)
+# ============================================================================
+.dockerignore
+docker-compose.override.yml
+
+# ============================================================================
+# GIT
+# ============================================================================
+.gitkeep
+.gitattributes
+
+# ============================================================================
+# OS SPECIFIC
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.Xauthority
+.bash_history
+.cache/
+.local/
+
+# ============================================================================
+# IMPORTANT: NEVER COMMIT THESE
+# ============================================================================
+# .env - Contains TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID
+# portfolio_config.json - May contain sensitive data
+# Any file with API keys, tokens, or credentials
